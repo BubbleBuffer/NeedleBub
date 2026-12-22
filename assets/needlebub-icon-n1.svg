@@ -1,37 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1280">
-<title>NeedleBub</title>
-<desc>A faceted calico cat whose chin line runs into a charcoal needle with an apricot thread loop.</desc>
-<metadata id="pawth-style" type="application/json">{"version":1,"kit":"kits/bubblebuffer.kit.svg"}</metadata>
-<metadata id="pawth-icon" type="application/json">{"version":1,"template":"android-adaptive"}</metadata>
-<g id="background" data-name="Background" data-icon-layer="background">
-<rect id="tile" data-name="Ivory tile" x="0" y="0" width="1280" height="1280" fill="#F2EBDD"/>
-</g>
-<g id="safe-fit" data-name="Safe-circle fit" transform="translate(640 640) scale(0.9856) translate(-624 -639)">
-<g id="head" data-name="Faceted head" data-part="head/faceted">
-<path id="shell" data-name="Milk face" d="M308.35  465.45L412.65  351.67H441.1L545.39  455.97L649.69  351.67H678.14L782.43  465.45V674.05L687.62  825.75H384.21L308.35  749.9Z" fill="#FFFAF1"/>
-<path id="lower-facet" data-name="Quiet lower facet" d="M308.35  693.01L393.69  768.86H725.54L687.62  825.75H384.21L308.35  749.9Z" fill="#E4DCCD"/>
-</g>
-<g id="ears" data-name="Calico ears" data-part="ears/calico">
-<path id="ear-left" data-name="Charcoal ear patch" d="M339.15  482.65L412.65  351.67L441.1  351.67L520.59  449.57L493.58  451.5L449.5  456.65L389.13  469.5Z" fill="#282A2F" stroke="#282A2F" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="ear-left-inset" data-name="Left milk ear inset" d="M357.86  454.4L422.07  382.7L476.18  440.8L445.23  438.42L405.63  441.93Z" fill="#FFFAF1"/>
-<path id="ear-right" data-name="Apricot ear patch" d="M782.43  465.45L678.14  351.67L649.69  351.67L562.99  466.37L642.49  476.65L717.7  478.39L768.06  490.7Z" fill="#DE945F"/>
-<path id="ear-right-inset" data-name="Right milk ear inset" d="M727.32  456.8L663.91  394.7L606.61  450.4L648.31  460.04L706.71  461.71Z" fill="#FFFAF1"/>
-</g>
-<g id="contour" data-name="Head contour" data-part="head/contour">
-<path id="outline" data-name="Cut-corner outline" d="M782.43  674.05V465.45L678.14  351.67H649.69L545.39  455.97L441.1  351.67H412.65L308.35  465.45V749.9L384.21  825.75H706.58" fill="none" stroke="#282A2F" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<g id="face" data-name="Happy face" data-part="face/happy">
-<path id="eye-left" data-name="Left happy eye" d="M393.69  588.71L436.35  546.05H450.58L493.25  588.71" fill="none" stroke="#282A2F" stroke-width="41.48" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="eye-right" data-name="Right happy eye" d="M597.54  588.71L640.21  546.05H654.43L697.1  588.71" fill="none" stroke="#282A2F" stroke-width="41.48" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="nose" data-name="Soft triangular nose" d="M532.12  626.64H558.66Q565.3  626.64  560.56  631.85L550.14  641.81Q545.39  646.07  540.65  641.81L530.22  631.85Q525.48  626.64  532.12  626.64Z" fill="#DE945F"/>
-<path id="smile" data-name="Double smile" d="M483.76  655.08C483.76  726.19  545.39  726.19  545.39  659.82C545.39  726.19  607.02  726.19  607.02  655.08" fill="none" stroke="#282A2F" stroke-width="37.93" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="cheek-left" data-name="Left rosy cheek" d="M374.73  645.6L403.17  652.24" fill="none" stroke="#DDA39D" stroke-width="26.07" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="cheek-right" data-name="Right rosy cheek" d="M687.62  652.24L716.06  645.6" fill="none" stroke="#DDA39D" stroke-width="26.07" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<g id="needle" data-name="Needle and thread" data-part="object/needle">
-<path id="needle-body" data-name="Needle with rounded tip" d="M616.74  878.27L798.1  599.37Q826.09  559.67  860.79  581.13Q893.26  602.58  861.91  637.98L666  908.31Q650.33  931.91  625.7  916.9Q601.06  902.94  616.74  878.27Z" fill="#282A2F"/>
-<path id="needle-eye" data-name="Needle eye" d="M830.93  611.08L809.21  641.5" fill="none" stroke="#FFFAF1" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="thread" data-name="Apricot thread" d="M830.89  628.56C948.44  666.1  993.22  762.65  937.24  837.74C892.46  902.1  802.9  880.66  825.3  816.29" fill="none" stroke="#DE945F" stroke-width="41.48" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-</g>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1280" viewBox="0 0 108 108">
+  <g id="background">
+    <rect id="tile" x="0" y="0" width="108" height="108" rx="0" ry="0" fill="#c9bce0" stroke="none" stroke-width="0"/>
+  </g>
+  <g id="cat" transform="matrix(0.075399 0 0 0.075399 5.54609 7.495013)">
+    <path id="thread-edge" d="M884.0 560.0L931.4 586.1L965.0 626.9L984.1 677.6L988.0 733.1L975.7 788.6L946.7 839.2L900.0 880.0L852.4 906.1L796.1 927.7L732.1 943.5L661.4 952.0L585.1 951.9L504.3 941.7L420.0 920.0" fill="none" stroke="#282a2f" stroke-width="118" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="thread" d="M884.0 560.0L931.4 586.1L965.0 626.9L984.1 677.6L988.0 733.1L975.7 788.6L946.7 839.2L900.0 880.0L852.4 906.1L796.1 927.7L732.1 943.5L661.4 952.0L585.1 951.9L504.3 941.7L420.0 920.0" fill="none" stroke="#de945f" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="fill" d="M300.0 468.7L406.0 287.5L450.7 270.0L583.3 382.2L636.7 382.2L769.3 270.0L814.0 287.5L920.0 468.7L920.0 707.6L831.3 805.2L716.3 850.0L503.7 850.0L388.7 805.2L300.0 707.6Z" fill="#fffaf1" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="facet" d="M300.0 670.0L388.7 752.4L512.7 805.2L707.3 805.2L831.3 752.4L920.0 670.0L920.0 707.6L831.3 805.2L716.3 850.0L503.7 850.0L388.7 805.2L300.0 707.6Z" fill="#e4dccd" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="ear-left" d="M300.0 468.7L406.0 287.5L450.7 270.0L583.3 382.2L512.7 451.2L397.3 494.5Z" fill="#282a2f" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="ear-right" d="M920.0 468.7L814.0 287.5L769.3 270.0L636.7 382.2L707.3 451.2L822.7 494.5Z" fill="#de945f" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="ear-shade" d="M920.0 468.7L814.0 287.5L822.7 373.0L840.3 443.0L822.7 494.5Z" fill="#c67a47" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="inset-left" d="M397.3 373.0L441.4 347.3L503.7 408.0L379.7 443.0Z" fill="#fffaf1" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="inset-right" d="M822.7 373.0L778.6 347.3L716.3 408.0L840.3 443.0Z" fill="#fffaf1" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="outline" d="M300.0 468.7L406.0 287.5L450.7 270.0L583.3 382.2L636.7 382.2L769.3 270.0L814.0 287.5L920.0 468.7L920.0 707.6L831.3 805.2L716.3 850.0L503.7 850.0L388.7 805.2L300.0 707.6Z" fill="none" stroke="#282a2f" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="face" transform="matrix(0.072383 0 0 0.072383 35.102647 45.55662)"><g transform="translate(0,0)">  <path id="face--eye-left" d="M41.0 77.0L88.0 30.0L106.0 30.0L153.0 77.0" fill="none" stroke="#282a2f" stroke-width="43" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="face--eye-right" d="M247.0 77.0L294.0 30.0L312.0 30.0L359.0 77.0" fill="none" stroke="#282a2f" stroke-width="43" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="face--nose" d="M176.0 120.0L224.0 120.0L206.0 144.0L194.0 144.0Z" fill="#dda39d" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+  <path id="face--smile" d="M134.0 152.0L136.8 176.6L144.3 194.3L154.9 205.2L167.0 209.4L179.1 206.9L189.7 198.0L197.2 182.6L200.0 161.0L202.8 182.6L210.3 198.0L220.9 206.9L233.0 209.4L245.1 205.2L255.7 194.3L263.2 176.6L266.0 152.0" fill="none" stroke="#282a2f" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="face--cheek-left" d="M7 143L45 152" fill="none" stroke="#dda39d" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="face--cheek-right" d="M355 152L393 143" fill="none" stroke="#dda39d" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g id="object" transform="matrix(0.075399 0 0 0.075399 5.54609 7.495013)">
+    <path id="needle" d="M664.0 912.0L844.0 556.0L866.0 532.0L894.0 530.0L914.0 548.0L912.0 576.0L700.0 928.0L678.0 934.0Z" fill="#dde5eb" stroke="#282a2f" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="needle-eye" d="M880 566L860 602" fill="none" stroke="#282a2f" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>

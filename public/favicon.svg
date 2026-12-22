@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <g id="background">
+    <rect id="tile" x="18" y="18" width="72" height="72" rx="16" fill="#c9bce0" stroke="none" stroke-width="0"/>
+  </g>
+  <g id="cat" transform="matrix(0.075399 0 0 0.075399 5.54609 7.495013)">
+    <path id="thread-edge" d="M884.0 560.0L931.4 586.1L965.0 626.9L984.1 677.6L988.0 733.1L975.7 788.6L946.7 839.2L900.0 880.0L852.4 906.1L796.1 927.7L732.1 943.5L661.4 952.0L585.1 951.9L504.3 941.7L420.0 920.0" fill="none" stroke="#282a2f" stroke-width="118" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="thread" d="M884.0 560.0L931.4 586.1L965.0 626.9L984.1 677.6L988.0 733.1L975.7 788.6L946.7 839.2L900.0 880.0L852.4 906.1L796.1 927.7L732.1 943.5L661.4 952.0L585.1 951.9L504.3 941.7L420.0 920.0" fill="none" stroke="#de945f" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="fill" d="M300.0 468.7L406.0 287.5L450.7 270.0L583.3 382.2L636.7 382.2L769.3 270.0L814.0 287.5L920.0 468.7L920.0 707.6L831.3 805.2L716.3 850.0L503.7 850.0L388.7 805.2L300.0 707.6Z" fill="#fffaf1" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="facet" d="M300.0 670.0L388.7 752.4L512.7 805.2L707.3 805.2L831.3 752.4L920.0 670.0L920.0 707.6L831.3 805.2L716.3 850.0L503.7 850.0L388.7 805.2L300.0 707.6Z" fill="#e4dccd" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="ear-left" d="M300.0 468.7L406.0 287.5L450.7 270.0L583.3 382.2L512.7 451.2L397.3 494.5Z" fill="#282a2f" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="ear-right" d="M920.0 468.7L814.0 287.5L769.3 270.0L636.7 382.2L707.3 451.2L822.7 494.5Z" fill="#de945f" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="ear-shade" d="M920.0 468.7L814.0 287.5L822.7 373.0L840.3 443.0L822.7 494.5Z" fill="#c67a47" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="inset-left" d="M397.3 373.0L441.4 347.3L503.7 408.0L379.7 443.0Z" fill="#fffaf1" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="inset-right" d="M822.7 373.0L778.6 347.3L716.3 408.0L840.3 443.0Z" fill="#fffaf1" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path id="outline" d="M300.0 468.7L406.0 287.5L450.7 270.0L583.3 382.2L636.7 382.2L769.3 270.0L814.0 287.5L920.0 468.7L920.0 707.6L831.3 805.2L716.3 850.0L503.7 850.0L388.7 805.2L300.0 707.6Z" fill="none" stroke="#282a2f" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="face" transform="matrix(0.072383 0 0 0.072383 35.102647 45.55662)"><g transform="translate(0,0)">  <path id="face--eye-left" d="M41.0 77.0L88.0 30.0L106.0 30.0L153.0 77.0" fill="none" stroke="#282a2f" stroke-width="43" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="face--eye-right" d="M247.0 77.0L294.0 30.0L312.0 30.0L359.0 77.0" fill="none" stroke="#282a2f" stroke-width="43" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="face--nose" d="M176.0 120.0L224.0 120.0L206.0 144.0L194.0 144.0Z" fill="#dda39d" stroke="none" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel"/>
+  <path id="face--smile" d="M134.0 152.0L136.8 176.6L144.3 194.3L154.9 205.2L167.0 209.4L179.1 206.9L189.7 198.0L197.2 182.6L200.0 161.0L202.8 182.6L210.3 198.0L220.9 206.9L233.0 209.4L245.1 205.2L255.7 194.3L263.2 176.6L266.0 152.0" fill="none" stroke="#282a2f" stroke-width="39" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="face--cheek-left" d="M7 143L45 152" fill="none" stroke="#dda39d" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="face--cheek-right" d="M355 152L393 143" fill="none" stroke="#dda39d" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g id="object" transform="matrix(0.075399 0 0 0.075399 5.54609 7.495013)">
+    <path id="needle" d="M664.0 912.0L844.0 556.0L866.0 532.0L894.0 530.0L914.0 548.0L912.0 576.0L700.0 928.0L678.0 934.0Z" fill="#dde5eb" stroke="#282a2f" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="needle-eye" d="M880 566L860 602" fill="none" stroke="#282a2f" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
